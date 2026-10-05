@@ -3,7 +3,8 @@ name: cutweight-diet
 description: >
   Audit the always-on context cost of an agent setup: installed skills, memory
   files (CLAUDE.md, AGENTS.md), and MCP tool schemas. Use when asked to audit,
-  trim, shrink, or cut skills or context, when an agent picks the wrong skill
+  trim, shrink, or cut skills or context, after installing a skill pack or
+  connecting an MCP server, when an agent picks the wrong skill
   or feels dumber after the setup grew, when MCP servers eat the context
   window, or when the token bill grows without more work getting done.
   Produces a keep/trim/cut table with measured numbers. Does not delete
@@ -17,11 +18,6 @@ Skill descriptions, memory files, MCP tool schemas: your agent reads all of
 it on every message before any work happens. Caching makes that cheap in
 dollars. It still fills the context window, and full windows measurably
 degrade output. This skill reads the whole bill.
-
-## When To Use
-
-After installing a skill pack or connecting an MCP server. When the agent
-picks the wrong skill. When the bill grows without more work done.
 
 ## Method
 

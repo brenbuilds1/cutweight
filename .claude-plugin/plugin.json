@@ -1,7 +1,7 @@
 {
   "name": "cutweight",
   "description": "Cut your agent's token weight: one dial (light, full, ultra, off) plus weigh-in, skill diet, and session cut.",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "author": {
     "name": "Bren Builds"
   }
