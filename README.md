@@ -58,6 +58,18 @@ against you.
 
 Path: [`skills/cutweight-cut/SKILL.md`](./skills/cutweight-cut/SKILL.md)
 
+## Benchmarks
+
+Public runs measuring token-saving skills (`caveman`, `ponytail`, and
+`karpathy-skills`) across coding models in Claude Code and Codex CLI live on
+[WorkloadBench](https://workloadbench.brenhq.com/skills). `cutweight` itself is
+not scored on that page.
+
+Full coding-model runs live on
+[workloadbench.brenhq.com](https://workloadbench.brenhq.com/), including
+[Pushback](https://workloadbench.brenhq.com/pushback) and the
+[Deep suite](https://workloadbench.brenhq.com/deep-suite/v4).
+
 ## Install
 
 Any agent (Claude Code, Codex, Cursor, Copilot, Gemini, Windsurf, more):
